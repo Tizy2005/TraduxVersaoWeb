@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Recibo";
+    Layout = "~/Views/Shared/_LayoutAuth.cshtml";
+}
+
+<h2 class="mb-4">Recibo</h2>
+<div class="card shadow">
+    <div class="card-body text-center py-5">
+        <h4>Cartão utilizado</h4>
+        <p class="fs-3">**** **** **** 0000</p>
+        <p>Nome: JOAO</p>
+        <p>Total: <strong>XX,XX €</strong></p>
+        <p>Data de pagamento: <span id="date"></span></p>
+        <hr>
+        <div class="d-flex justify-content-center gap-3">
+            <a href="#" class="btn btn-outline-success">Transferir</a>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Voltar</a>
+        </div>
+        <div class="mt-4">
+            <p class="text-success fw-bold">Arquivo salvo</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.getElementById('date').textContent = new Date().toLocaleDateString('pt-PT');
+</script>

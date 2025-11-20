@@ -1,10 +1,20 @@
-﻿@model HomeModel
-@{
-    ViewData["Title"] = "Home Page";
+﻿@{
+    ViewData["Title"] = "Pagina inicial";
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
 <div class="text-center">
-    <h1 class="display-4">BEM VINDO, @Model.Nome</h1>
-    <span>Seu email é @Model.Email</span>
-    <img src="/img/bob.jpg" alt="Alternate Text" width="150px"; height="100px" />
+    <h1 class="display-4 mb-5">Pagina inicial</h1>
+    <div class="row">
+        <div class="col-md-6">
+            <p class="lead text-start">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                et dolore magna aliqua. Sit amet nulla facilisi morbi tempus iaculis. Viverra vitae congue eu consequat ac.
+                Proin sed libero enim sed faucibus turpis in.
+            </p>
+        </div>
+        <div class="col-md-6">
+            <img src="https://via.placeholder.com/400" alt="Placeholder" class="img-fluid rounded" />
+        </div>
+    </div>
 </div>

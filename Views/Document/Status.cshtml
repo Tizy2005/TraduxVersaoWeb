@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Estado dos documentos";
+    Layout = "~/Views/Shared/_LayoutAuth.cshtml";
+}
+
+<h2 class="mb-4">Estado dos documentos</h2>
+<div class="row">
+    <div class="col-md-4">
+        <div class="card text-center mb-3 border-warning">
+            <div class="card-header bg-warning text-dark">A serem confirmados</div>
+            <div class="card-body">
+                <p>Documento1.pdf</p>
+                <button class="btn btn-outline-primary">pagar</button>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-center mb-3 border-info">
+            <div class="card-header bg-info text-white">Em processo</div>
+            <div class="card-body">
+                <p>Documento2.pdf</p>
+                <button class="btn btn-info" disabled>Em tradução</button>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-center mb-3 border-success">
+            <div class="card-header bg-success text-white">Finalizados</div>
+            <div class="card-body">
+                <p>Documento3.pdf</p>
+                <button class="btn btn-success">Transferir</button>
+            </div>
+        </div>
+    </div>
+</div>

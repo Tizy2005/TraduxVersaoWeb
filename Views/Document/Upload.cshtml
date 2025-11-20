@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Traduzir Documento";
+    Layout = "~/Views/Shared/_LayoutAuth.cshtml";
+}
+
+<div class="container py-5">
+    <h1 class="page-title">Traduza documentos</h1>
+
+    <div class="text-center mb-5">
+        <p class="text-muted fs-5">Aqui você pode escolher qual documento gostaria de traduzir</p>
+        <p class="text-danger fw-bold">Apenas aceitamos PDF</p>
+    </div>
+
+    <div class="upload-zone mx-auto" style="max-width: 600px;">
+        <i class="bi bi-cloud-upload"></i>
+        <h3 class="mt-4 mb-3">Clique para escolher o ficheiro</h3>
+        <p class="text-muted">ou arraste e solte o seu PDF aqui</p>
+
+        <form asp-action="Upload" enctype="multipart/form-data" method="post" class="mt-4">
+            <input type="file" name="file" accept=".pdf" class="d-none" id="fileInput" onchange="this.form.submit()" />
+            <button type="button" class="btn btn-primary btn-lg px-5" onclick="document.getElementById('fileInput').click()">
+                Escolher ficheiro
+            </button>
+        </form>
+    </div>
+</div>

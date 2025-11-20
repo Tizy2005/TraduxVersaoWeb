@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Sign Up";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <h2 class="text-center mb-4">Sign Up</h2>
+        <div class="card shadow">
+            <div class="card-body">
+                <form asp-action="Register" method="post">
+                    <div class="mb-3">
+                        <label>Nome</label>
+                        <input type="text" class="form-control" name="Nome" required />
+                    </div>
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" class="form-control" name="Email" required />
+                        <small class="text-danger">@ViewBag.EmailError</small>
+                    </div>
+                    <div class="mb-3">
+                        <label>Username</label>
+                        <input type="text" class="form-control" name="Username" required />
+                        <small class="text-danger">@ViewBag.UsernameError</small>
+                    </div>
+                    <div class="mb-3">
+                        <label>Password</label>
+                        <input type="password" class="form-control" name="Password" required />
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" onclick="this.previousElementSibling.type = this.checked ? 'text' : 'password'">
+                            <label class="form-check-label">Mostrar Password</label>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label>Repetir password</label>
+                        <input type="password" class="form-control" name="ConfirmPassword" required />
+                        <small class="text-danger">@ViewBag.PasswordError</small>
+                    </div>
+                    <button type="submit" class="btn btn-dark w-100">Criar Conta</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

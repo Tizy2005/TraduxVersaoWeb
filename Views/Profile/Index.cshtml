@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Definições da conta";
+    Layout = "~/Views/Shared/_LayoutAuth.cshtml";
+}
+
+<h2 class="mb-4">Definições da conta</h2>
+<div class="card">
+    <div class="card-body">
+        <form>
+            <div class="row mb-3">
+                <div class="col-sm-3"><strong>Username</strong></div>
+                <div class="col-sm-9">joaosilva</div>
+            </div>
+            <div class="row mb-3">
+                <div class="col-sm-3"><strong>Nome</strong></div>
+                <div class="col-sm-9">João Silva</div>
+            </div>
+            <div class="row mb-3">
+                <div class="col-sm-3"><strong>Email</strong></div>
+                <div class="col-sm-9">joao@email.com</div>
+            </div>
+            <hr>
+            <a asp-action="Edit" class="btn btn-outline-primary">Alterar dados</a>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Voltar</a>
+        </form>
+    </div>
+</div>

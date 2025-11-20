@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Quem somos";
+    Layout = User.Identity.IsAuthenticated ? "~/Views/Shared/_LayoutAuth.cshtml" : "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="text-center mb-5">Quem somos</h2>
+<div class="row">
+    <div class="col-md-6">
+        <p class="lead">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+            et dolore magna aliqua. Sit amet nulla facilisi morbi tempus iaculis. Viverra vitae congue eu consequat ac.
+            Proin sed libero enim sed faucibus turpis in.
+        </p>
+    </div>
+    <div class="col-md-6 text-center">
+        <img src="https://via.placeholder.com/500x300" class="img-fluid rounded shadow" alt="Quem somos" />
+    </div>
+</div>

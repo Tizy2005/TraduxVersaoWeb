@@ -1,0 +1,26 @@
+﻿<h2>Traduza documentos</h2>
+<p class="text-danger">Escolha a linguagem de destino e a linguagem a traduzir</p>
+
+<form asp-action="ConfirmPayment">
+    <div class="row my-4">
+        <div class="col-md-5">
+            <select class="form-select" name="SourceLang">
+                <option>Idioma do ficheiro</option>
+                <!-- opções -->
+            </select>
+        </div>
+        <div class="col-md-2 text-center pt-2">→</div>
+        <div class="col-md-5">
+            <select class="form-select" name="TargetLang">
+                <option>Idioma para tradução</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="text-center my-5">
+        <h1><i class="bi bi-file-earmark-text"></i></h1>
+        <h4>Esse serviço vai custar:</h4>
+        <h2>PRECO €</h2>
+        <button type="submit" class="btn btn-success btn-lg mt-3">Pagar e traduzir</button>
+    </div>
+</form>
